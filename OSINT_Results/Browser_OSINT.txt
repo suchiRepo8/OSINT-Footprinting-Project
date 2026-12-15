@@ -1,0 +1,28 @@
+
+BROWSER-BASED OSINT ANALYSIS
+
+Target Domain: example.com
+Website: https://example.com/
+
+1.Website Observation
+
+The website displays the Title "Example Domain".
+It states that the Domain is reserved for documentation examples.
+
+2.HTML Source Analysis
+the HTML source was inspired using Firefox.
+
+Observations:
+- Documents type: HTML
+-Language: English (en)
+-Charcter encoding: UTF -8
+-Viewport metadata is present.
+-Page title: Example Domain
+
+3.Findings 
+The Website is a demonstration domain.
+no real organisation or personal information was targeted
+
+4.Conclusion
+Browser inspection helped identify publicly visible
+Website information and basic HTML metadata 

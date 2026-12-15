@@ -1,0 +1,14 @@
+===== EMAIL SECURITY ANALYSIS =====
+From: security@example.test
+To: student@example.test
+Subject: Security Awareness Test
+Reply-To: unknown@example.test
+Authentication Results: spf=fail; dkim=none; dmarc=fail
+
+===== SECURITY OBSERVATIONS =====
+[WARNING] Reply-To differs from the sender.
+[WARNING] SPF authentication failed.
+[WARNING] No DKIM signature was reported.
+[WARNING] DMARC authentication failed.
+
+Analysis completed using synthetic data.

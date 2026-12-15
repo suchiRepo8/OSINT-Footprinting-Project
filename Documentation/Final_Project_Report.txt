@@ -1,0 +1,117 @@
+PROJECT TITLE:
+OSINT FOOTPRINTING TO TARGETED PHISHING EMULATION
+
+1. ABSTRACT
+
+This project demonstrates Open Source Intelligence (OSINT)
+techniques and email security awareness through a controlled
+educational simulation.
+
+Public domain information was examined using WHOIS, DNS,
+Maltego and browser inspection. A synthetic email sample was
+analysed using Python to identify suspicious email indicators.
+
+2. INTRODUCTION
+
+OSINT involves collecting and analysing publicly available
+information from online sources.
+
+Phishing is a social engineering technique in which
+fraudulent communications attempt to deceive users.
+
+This project explores reconnaissance concepts and
+phishing awareness in a controlled environment.
+
+3. OBJECTIVES
+
+- Understand OSINT and domain footprinting.
+- Examine WHOIS and DNS records.
+- Explore domain information using Maltego.
+- Inspect publicly available website information.
+- Analyse synthetic email headers using Python.
+- Understand email security indicators.
+- Study relevant MITRE ATT&CK concepts.
+
+4. TOOLS AND TECHNOLOGIES
+
+- Kali Linux
+- Oracle VirtualBox
+- WHOIS
+- DIG
+- Maltego
+- Mozilla Firefox
+- Python 3
+- Nano Text Editor
+- GitHub
+
+5. PROJECT METHODOLOGY
+
+The project was divided into the following stages:
+
+Stage 1: Domain Information Gathering
+WHOIS was used to examine domain registration information.
+
+Stage 2: DNS Analysis
+DNS A, MX, TXT and DMARC records were examined using DIG.
+
+Stage 3: Visual OSINT Analysis
+Maltego was used to create a graph containing domain entities.
+Automated transforms were limited by the free licence.
+
+Stage 4: Browser-Based OSINT
+The example.com website and its HTML source were inspected
+using Mozilla Firefox.
+
+Stage 5: Python Email Analysis
+A synthetic email sample was analysed using Python.
+The script checked sender information, Reply-To and
+authentication indicators.
+
+Stage 6: MITRE ATT&CK Mapping
+Relevant reconnaissance and phishing-awareness concepts
+were documented.
+
+6. RESULTS AND OBSERVATIONS
+
+- WHOIS provided domain registration information.
+- DNS queries returned domain record information.
+- DMARC policy information was successfully examined.
+- Maltego graph creation was successful.
+- Browser inspection revealed basic HTML metadata.
+- Python identified the configured synthetic email warnings.
+
+7. LIMITATIONS
+
+- Maltego automated transforms required additional licence
+  access.
+- The project used a demonstration domain.
+- Email analysis used synthetic data.
+- No real phishing emails were sent.
+
+8. ETHICAL CONSIDERATIONS
+
+This project was performed for educational purposes.
+Only demonstration-domain information and synthetic
+email data were used.
+
+No real individuals were targeted.
+No credentials or personal information were collected.
+
+9. CONCLUSION
+
+This project provided practical understanding of OSINT
+footprinting, DNS analysis, website inspection and
+email security awareness.
+
+It also demonstrated how Python can assist in identifying
+suspicious email indicators.
+
+The project highlights the importance of ethical
+reconnaissance and cybersecurity awareness.
+
+10. FUTURE ENHANCEMENTS
+
+- Explore additional authorised OSINT tools.
+- Improve automated email-header analysis.
+- Add further security-awareness test cases.
+- Expand the project documentation.

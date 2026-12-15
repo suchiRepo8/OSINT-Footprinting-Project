@@ -1,0 +1,40 @@
+MITRE ATT&CK MAPPING
+Project: OSINT Footprinting to Targeted Phishing Emulation
+
+1. INTRODUCTION
+MITRE ATT&CK is a knowledge base that describes
+cybersecurity tactics and techniques.
+
+2. RELEVANT TECHNIQUES
+
+A. Reconnaissance
+Purpose: Collecting publicly available information
+about a domain.
+Project activity: WHOIS, DNS and browser-based
+OSINT analysis.
+
+B. Phishing Awareness
+Purpose: Understanding how suspicious emails
+may be used in social engineering.
+Project activity: Analysis of a synthetic email sample.
+
+C. User Awareness
+Purpose: Recognising suspicious email indicators.
+Project activity: Identifying mismatched Reply-To
+addresses and authentication failures.
+
+3. SECURITY OBSERVATIONS
+- Public information can support reconnaissance.
+- Email authentication helps identify suspicious messages.
+- Users should verify unexpected communications.
+- Security awareness helps reduce phishing risks.
+
+4. ETHICAL SCOPE
+This project uses example.com and synthetic email data.
+No real users were targeted.
+No real phishing emails were sent.
+No credentials were collected.
+
+5. CONCLUSION
+MITRE ATT&CK provides a framework for understanding
+reconnaissance and phishing-related security risks.
